@@ -1,7 +1,7 @@
 {
-  "channel-version": "2026-12-10T03:18:51Z (b350a88f0c)",
-  "darwin-arm64": "08a2556cc23ce07353ed5862312d8ea9364d1cfc2abe090886f87503ad7962e7",
-  "linux-arm64": "0c14bc637deaca5de2a6d600a9e17f7dcfea1addb7bf787a71145504abac5e40",
-  "linux-x86_64": "e38e4c04e007924a3ddedd3eb465bc528759299b996b58e130e2fce1e41b8cee",
-  "revision": "b350a88f0cb1ce0c8cd16b73e7665eda326e2e04"
+  "channel-version": "2026-12-10T06:18:11Z (a34846c689)",
+  "darwin-arm64": "94c91e70a7d075d29395501c01bcc673aa03199793db4052e99c4cb2cb2ebfcf",
+  "linux-arm64": "09be9bd5d35e995c9dbfe3a3198ef40f16f7e451b5430c587497c6ee7624ef67",
+  "linux-x86_64": "31de322aea3e91e514a3ee955823ffbc4ed6262361acb20e5883776a1de7e393",
+  "revision": "a34846c689d676dcb87c44b7e89e5ee94c6a6d44"
 }
